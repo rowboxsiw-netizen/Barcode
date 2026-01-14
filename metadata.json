@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SmartScan Pro",
+  "description": "A premium AI-powered product discovery tool that identifies products from barcodes using Gemini and Google Search to provide real-time pricing and details.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
